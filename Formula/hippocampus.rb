@@ -9,23 +9,23 @@ class Hippocampus < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/fastbean-au/hippocampus/releases/download/v0.57.2/hippocampus_v0.57.2_darwin_arm64.tar.gz"
-      sha256 "327e6307fee5521b455a3dd69db78cd8fd1255a7c7a0a113d3527b2961e2c974"
+      url "https://github.com/fastbean-au/hippocampus/releases/download/v0.57.3/hippocampus_v0.57.3_darwin_arm64.tar.gz"
+      sha256 "721bb0e4978b82a81cdaa04d75bb38563655444459868a42b4e6c61a89f6fc09"
     end
     on_intel do
-      url "https://github.com/fastbean-au/hippocampus/releases/download/v0.57.2/hippocampus_v0.57.2_darwin_amd64.tar.gz"
-      sha256 "5df68bb458f4571bfdc3ca216607c7f3deb41ace233597467f77107c80b3e4e7"
+      url "https://github.com/fastbean-au/hippocampus/releases/download/v0.57.3/hippocampus_v0.57.3_darwin_amd64.tar.gz"
+      sha256 "28e922af9d7be96cafc596002ff85083a7074d848799724aa2479c0b2ebd5e98"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/fastbean-au/hippocampus/releases/download/v0.57.2/hippocampus_v0.57.2_linux_arm64.tar.gz"
-      sha256 "417140fa4cc173768b71400b256980dde5abc146500a2afa805fde87777a92cb"
+      url "https://github.com/fastbean-au/hippocampus/releases/download/v0.57.3/hippocampus_v0.57.3_linux_arm64.tar.gz"
+      sha256 "06ad0b7a3e29b2a2572e7aaefd023ae00a860be972c7ea074b9c39a00c8946cd"
     end
     on_intel do
-      url "https://github.com/fastbean-au/hippocampus/releases/download/v0.57.2/hippocampus_v0.57.2_linux_amd64.tar.gz"
-      sha256 "57270359772115227ba1d3ee0b3e67abd5617bf6faa940f42a22137bc4671adf"
+      url "https://github.com/fastbean-au/hippocampus/releases/download/v0.57.3/hippocampus_v0.57.3_linux_amd64.tar.gz"
+      sha256 "9ba1ef55abd2a2e16eee27409cc050b5778dc493e3c4a8bb56acfba2a6a46917"
     end
   end
 
